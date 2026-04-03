@@ -1,0 +1,5 @@
+{
+  "version": "2026.1.5",
+  "update_url": "https://wwbcl.lanzoum.com/i09hF3mcmjrg",
+  "description": "✨ 新增功能：\n- 地理逆编码计算工具\n- Tab地理空间查询工具\n\n🐛 修复问题：\n- 修复了在某些设备上闪退的Bug\n- 优化了内存占用，提升流畅度\n\n🔧 其他改进：\n- 更新了第三方库到最新版本\n- 提升了启动速度约15%"
+}
